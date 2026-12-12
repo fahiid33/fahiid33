@@ -1,40 +1,7 @@
-# Hi, I'm Fahd Stitou
+# Fahd Stitou
 
-**Backend-leaning full-stack engineer** · NestJS · Next.js · TypeScript · Morocco
+Full-stack engineer focused on backend systems and security. I build NestJS and Next.js platforms in TypeScript, with encryption, key management, digital signatures and access control designed in, and edge delivery that holds up under heavy traffic.
 
-I build secure, high-traffic web platforms. From November 2024 to November 2026 I worked as a full-stack engineer at SensThings on national systems for Morocco's Ministry of Education and for Groupe Le Matin. I trained at 1337, the Moroccan campus of the 42 Network.
-
-I'm open to remote, hybrid or on-site backend and full-stack roles, including security-focused work.
-
-[Portfolio](https://fahd-stitou-portfolio.vercel.app) · [CV (PDF)](https://fahd-stitou-portfolio.vercel.app/fahd-stitou-cv.pdf) · [LinkedIn](https://www.linkedin.com/in/fahdstitu/) · [Email](mailto:fahdstitou263@gmail.com)
-
-## Work I've shipped
-
-The code for these is private client work, so each link goes to a case study.
-
-| Project | What I did | Stack |
-|---|---|---|
-| [**Exam Edition**](https://fahd-stitou-portfolio.vercel.app/work/exam-edition), Ministry of Education | Encryption workflows, key management, digital signatures and per-recipient watermarking to distribute national exam papers securely to regional academies | Next.js, NestJS, microservices, MongoDB |
-| [**T3 Credentials**](https://fahd-stitou-portfolio.vercel.app/work/t3-credentials), Ministry of Education | Owned the portal for exam results, digital diplomas and transcripts. Cloudflare edge delivery, WAF and bot protection; 100,000 users in five minutes on results day with zero downtime | Next.js, NestJS, microservices, MongoDB, Cloudflare |
-| [**Ma Coupe du Monde 2030**](https://fahd-stitou-portfolio.vercel.app/work/ma-coupe-du-monde-2030), Groupe Le Matin | Led development of a citizen-participation platform: accounts, idea submission, moderation, voting and live statistics for 1,676 registered users | Next.js, NestJS, PostgreSQL |
-
-## Tech I work with
-
-- **Backend:** Node.js, NestJS, REST APIs, microservices
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, MUI, shadcn/ui
-- **Data:** PostgreSQL, MongoDB, Redis, SQLCipher
-- **Security:** encryption, key management, digital signatures, access control
-- **Infra:** Cloudflare, Docker, Kubernetes, Linux, Git
-- **Also:** C, C++, Python, Bash, Playwright, Puppeteer
-
-## Open-source projects here (1337 / 42 Network)
-
-| Repo | What it is |
-|---|---|
-| [ft_transcendence](https://github.com/fahiid33/42_Transcendance) | Real-time multiplayer Pong with chat, 42 OAuth and 2FA. Team of three. NestJS, React, PostgreSQL, Socket.IO |
-| [webserv](https://github.com/fahiid33/42-webserv) | HTTP server in C++98 with non-blocking I/O, CGI and file uploads |
-| [inception](https://github.com/fahiid33/42-inception) | NGINX (TLS), WordPress and MariaDB as separate Docker containers with Docker Compose |
-| [minishell](https://github.com/fahiid33/42-minishell) | A Unix shell in C with pipes, redirections and environment variables |
-| [philosophers](https://github.com/fahiid33/42-philosophers) | The dining philosophers problem in C with threads, mutexes and semaphores |
-
-Languages: Arabic (native), English (professional), French (intermediate).
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahdstitou263@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5Ljc1aDR2MTEuMjVIM3pNOS41IDkuNzVoMy44djEuNmguMDZjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43NyAyLjYgNC43NyA2VjIxaC00di01YzAtMS4yLS4wMi0yLjczLTEuNjYtMi43My0xLjY3IDAtMS45MiAxLjMtMS45MiAyLjY0VjIxaC00eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/fahdstitu/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://fahd-stitou-portfolio.vercel.app)
